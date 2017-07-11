@@ -18,6 +18,7 @@
 * File hierarchy for accompanying files and the most efficient, organized, and open way to sort them and read them.
 
 ### Short-term goals:
+* Develop a DAW that utilizes this filetype as a proof-of-concept.
 * Develop something to convert existing project filetypes to this new filetype and vice versa.
 
 ### Long-term goals:
